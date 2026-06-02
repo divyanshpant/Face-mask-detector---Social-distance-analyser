@@ -15,9 +15,6 @@ Table of Content
 
 DEMO
 ----------
-https://www.linkedin.com/posts/activity-6684432737618677760-a7Pz
-
-https://www.youtube.com/watch?v=qI8rEYc5Dgo
 
 ![Covid-19 fask mask  (1)](https://user-images.githubusercontent.com/41515202/94375638-b44efc80-0132-11eb-9e43-da29de98f76b.png)
 
